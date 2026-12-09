@@ -1,0 +1,18 @@
+# Python virtual environment & cache
+.venv/
+scripts/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / generated artifacts
+*_raw.md
+_extracted_images/
+audio_parts/
+*.mp3
+*.qta
+*.m4a
